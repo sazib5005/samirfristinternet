@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sameer First Internet</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    nav { background: #333; overflow: hidden; }
+    nav a { float: left; display: block; color: white; text-align: center; padding: 14px 20px; text-decoration: none; }
+    nav a:hover { background-color: #ddd; color: black; }
+    section { padding: 20px; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+    .contact { background: #e0f7fa; padding: 15px; margin-top: 20px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sameer First Internet</h1>
+  <p>আপনার শহরে দ্রুত ও বিশ্বস্ত ইন্টারনেট সেবা</p>
+</header>
+
+<nav>
+  <a href="#home">হোম</a>
+  <a href="#services">সার্ভিস</a>
+  <a href="#contact">যোগাযোগ</a>
+</nav>
+
+<section id="home">
+  <h2>স্বাগতম</h2>
+  <p>আমরা আপনাদের শহরে দ্রুত এবং সস্তা ইন্টারনেট সেবা দিচ্ছি। আমাদের সাথে থাকুন এবং সবচেয়ে ভালো ইন্টারনেট সুবিধা উপভোগ করুন।</p>
+</section>
+
+<section id="services">
+  <h2>সার্ভিস</h2>
+  <ul>
+    <li>10 Mbps, 20 Mbps ইন্টারনেট প্ল্যান</li>
+    <li>24/7 গ্রাহক সহায়তা</li>
+    <li>ডাটা প্যাকেজ এবং হোম ইন্টারনেট</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>যোগাযোগ</h2>
+  <div class="contact">
+    <p>ফোন / WhatsApp: 01732447663</p>
+    <p>ইমেইল: sameerfirstinternet@example.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Sameer First Internet. সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+</body>
+</html>
